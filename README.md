@@ -20,6 +20,7 @@ The first thing I did was create a sheet with multiple pages (Main, Income, Expe
 
 ### Main Sheet + Fomrulas
 <img width="632" height="382" alt="image" src="https://github.com/user-attachments/assets/078c1c24-dc08-4e1e-847d-87b78c505338" />
+
 Formulas Used to get the data across the pages were:
 
  - Income - =SUMIFS(Income!B:B, Income!D:D, ">="&DATE(2026, ROW()-3, 1), Income!D:D, "<="&EOMONTH(DATE(2026, ROW()-3, 1),0))
