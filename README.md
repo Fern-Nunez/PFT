@@ -31,6 +31,9 @@ Formulas Used to get the data across the pages were:
 ## Power Bi
 For Power Bi, I had to add the data from my Google Sheet and transform it to remove all the unneeded columns and rows. Once that was done, I added multiple visuals showing the data to make it easier to understand.
 
+<img width="1423" height="807" alt="image" src="https://github.com/user-attachments/assets/4e54bd52-65a0-4529-b7b3-96075dc8ef77" />
+
+Based on the data, January was the worst performing month by far. Overall, Bills accounted for almost half of the income coming in at 42% which is expected and transportation at 27% which also makes sense. Based on that, figuring how to cut on those would leave more room for money left which can be saved.
 
 
 ## n8n
