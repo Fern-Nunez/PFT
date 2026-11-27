@@ -36,6 +36,8 @@ For Power Bi, I had to add the data from my Google Sheet and transform it to rem
 Based on the data, January was the worst performing month by far. Overall, Bills accounted for almost half of the income coming in at 42% which is expected and transportation at 27% which also makes sense. Based on that, figuring how to cut on those would leave more room for money left which can be saved.
 
 
+
+
 ## n8n
 
 Lastly was the n8n automation which grabbed all of the data from the google sheets and made it easy to see on mobile so I dont have to access the Google Sheet all the time. I actually made two automations, one for adding records to the sheets and one for displaying them to my phone. Here are screenshots of both of the automations:
@@ -46,3 +48,12 @@ Lastly was the n8n automation which grabbed all of the data from the google shee
 ### Checker Automation
 <img width="714" height="213" alt="image" src="https://github.com/user-attachments/assets/0032063d-7d4b-46e6-b867-39a6b8f2f290" />
 
+
+
+
+## What I would improve
+
+- Replace the hard-coded year (2026) in the formulas so the sheet rolls over to new years automatically
+- Add an end date to subscriptions so canceled ones stop counting
+- Sort the "Left by Month" chart by calendar order instead of alphabetically
+- Hide months without data yet, which currently show only the subscription total as a loss
